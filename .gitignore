@@ -129,3 +129,6 @@ issues/*
 !images/celltype_explorer_screenshot.png
 data/classifier-training/
 scripts/analysis/reproduce_classifier
+
+# Local notes
+scripts/preprocessing/em_2p_registration/TODO.md
